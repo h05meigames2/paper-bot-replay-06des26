@@ -2,7 +2,7 @@
 // (agent-fun/replay/v2).
 //
 // Idea, in one paragraph: buy a new curve in its first few slots, while its opening
-// tape still looks honest — the creator's own buy is modest, the creator has not sold,
+// tape still looks honest: the creator's own buy is modest, the creator has not sold,
 // only a handful of distinct wallets are in so far (a launch bundled by many wallets is a
 // dump in waiting), and the price has not already run away from its create price. Then get
 // out fast on a fixed plan, not on hope: take profit at +15%, stop loss at -12%, out within
